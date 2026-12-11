@@ -2,10 +2,10 @@
 -- ~/whoami
 
 local TenzDelek = {
-  role = "software engineer",
-  company = "OpenPecha",
-  languages = { "typescript", "python" },
-  editor = "cursor",
+  role = "software engineer 2",
+  company = "WeBuddhist",
+  languages = "ai",
+  editor = "claude",
   site = "https://tenzin-delek.vercel.app",
 }
 ```
